@@ -7,7 +7,7 @@ Work with sajn e-signature documents from Cursor, and build and debug integratio
 | Component | What it does |
 |---|---|
 | `sajn` MCP server | Connects to your sajn workspace at `https://app.sajn.se/api/mcp`. Find, draft, fill in, send, and follow up on documents. Read API logs and webhook deliveries. |
-| `sajn-docs` MCP server | Searches the sajn documentation at `https://docs.sajn.se/mcp`. Needs no login. |
+| `sajn-docs` MCP server | Searches the sajn documentation at `https://www.sajn.se/docs/mcp`. Needs no login. |
 | `sajn-documents` skill | Tells the agent how to send a document safely: check readiness, confirm with you, then send. |
 | `sajn-api` skill | Tells the agent how to call the REST API, verify webhooks, and debug a live integration. |
 
@@ -40,9 +40,9 @@ node scripts/validate.mjs
 
 ## Learn more
 
-- [sajn MCP server](https://docs.sajn.se/ai/workspace-mcp)
-- [sajn API quickstart](https://docs.sajn.se/get-started/quickstart)
-- [Verify webhook signatures](https://docs.sajn.se/webhooks/verify-signatures)
+- [sajn MCP server](https://www.sajn.se/docs/ai/workspace-mcp)
+- [sajn API quickstart](https://www.sajn.se/docs/get-started/quickstart)
+- [Verify webhook signatures](https://www.sajn.se/docs/webhooks/verify-signatures)
 
 ## License
 

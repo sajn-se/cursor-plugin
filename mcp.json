@@ -6,7 +6,7 @@
         },
         "sajn-docs": {
             "type": "http",
-            "url": "https://docs.sajn.se/mcp"
+            "url": "https://www.sajn.se/docs/mcp"
         }
     }
 }

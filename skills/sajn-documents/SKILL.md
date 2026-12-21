@@ -12,7 +12,7 @@ The `sajn` MCP server acts in one sajn workspace, as the user who approved the c
 - Start with the listed tools: `findDocuments`, `getDocument`, `getParties`, `getFields`, `getSettings`, `getDocumentReadiness`, `summarizeContent`, `findTemplates`, `getTemplate`, `findContacts`, `createDocument`, `addParty`, `setFieldValues`, `addDocumentFile`, `createContact`, and `sendDocument`.
 - For anything else, call `findTools` with a short description of the task. Run what it returns with `runReadOnlyTool` or `runTool`.
 - If `findTools` lists the tool under `blockedByPolicy`, the workspace has switched it off for AI agents. Tell the user; don't search again.
-- If no tool covers the task, call `reportMissingCapability` and tell the user to do it in the sajn app.
+- If no tool covers the task, tell the user to do it in the sajn app and offer to report the missing function to sajn. Call `reportMissingCapability` only after they agree.
 
 ## Send a document
 
